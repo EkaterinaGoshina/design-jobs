@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-01",
   "jobs": [
     {
       "s": "uxwork",
@@ -874,6 +874,32 @@
     },
     {
       "s": "hh.ru",
+      "pid": 139447195,
+      "date": "2026-12-01",
+      "time": "02:09",
+      "t": "Ведущий дизайнер e-commerce / арт-директор (баннеры и карточки маркетплейсов)",
+      "c": "Инфинити",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139447195"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139812843,
+      "date": "2026-11-30",
+      "time": "21:05",
+      "t": "Бренд-менеджер",
+      "c": "TOP NUTRITION",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139812843"
+    },
+    {
+      "s": "hh.ru",
       "pid": 139713521,
       "date": "2026-11-30",
       "time": "20:30",
@@ -1014,45 +1040,6 @@
       "role": "other",
       "sal": null,
       "url": "https://hh.ru/vacancy/139805503"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139992307,
-      "date": "2026-11-30",
-      "time": "17:11",
-      "t": "Проектный бренд-менеджер",
-      "c": "Эвентус",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139992307"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 136241915,
-      "date": "2026-11-30",
-      "time": "17:01",
-      "t": "Ведущий бренд менеджер / Менеджер продукта - бытовая химия, косметика",
-      "c": "МУЛЬСАН",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 230 000 до 460 000 ₽",
-      "url": "https://hh.ru/vacancy/136241915"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139933164,
-      "date": "2026-11-30",
-      "time": "16:47",
-      "t": "Ассистент коммерческого директора",
-      "c": "НТЦ Сфера",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 120 000 ₽",
-      "url": "https://hh.ru/vacancy/139933164"
     },
     {
       "s": "hh.ru",
