@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "jobs": [
     {
       "s": "uxwork",
@@ -221,19 +221,6 @@
       "role": "product",
       "sal": "#Москва #продукт",
       "url": "https://career.ozon.ru/fintech/vacancy/c40af054-725c-42e9-ac9a-64383b5d0f32"
-    },
-    {
-      "s": "dsgn_vacancies",
-      "pid": 6455,
-      "date": "2026-12-03",
-      "time": "15:31",
-      "t": "Ищу классного дизайнера для красивого визуала клиники дерматологии.",
-      "c": "—",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "Задачи: делать визуал для сторис, постов/каруселей, и обложек на видео (каждый день).",
-      "url": "https://t.me/imyafamiliyaaaaa"
     },
     {
       "s": "dsgn_vacancies",
@@ -952,6 +939,45 @@
     },
     {
       "s": "hh.ru",
+      "pid": 140241842,
+      "date": "2026-12-08",
+      "time": "07:43",
+      "t": "Директор по продукту/Head of Product",
+      "c": "Простые Решения",
+      "lvl": "lead",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140241842"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139861555,
+      "date": "2026-12-07",
+      "time": "21:31",
+      "t": "Директор департамента складных и фиксированных ножей",
+      "c": "Котлер",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139861555"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139338421,
+      "date": "2026-12-07",
+      "time": "21:16",
+      "t": "UX/UI дизайнер/дизайнер продукта",
+      "c": "Киноплан",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "product",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139338421"
+    },
+    {
+      "s": "hh.ru",
       "pid": 140168892,
       "date": "2026-12-07",
       "time": "19:59",
@@ -1043,16 +1069,29 @@
     },
     {
       "s": "hh.ru",
-      "pid": 139329722,
-      "date": "2026-12-07",
-      "time": "17:51",
-      "t": "Руководитель отдела продаж (e-commerce)",
-      "c": "MolecularMeal",
+      "pid": 140056890,
+      "date": "2026-12-08",
+      "time": "06:08",
+      "t": "Инженер-наладчик (разработка электроники)",
+      "c": "НПП ТехноЛаб",
       "lvl": "unknown",
       "fmt": "unknown",
       "role": "other",
-      "sal": "от 140 000 ₽",
-      "url": "https://hh.ru/vacancy/139329722"
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140056890"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139861323,
+      "date": "2026-12-07",
+      "time": "20:46",
+      "t": "UX/UI-дизайнер",
+      "c": "ROSSKO",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "ux",
+      "sal": "от 180 000 ₽",
+      "url": "https://hh.ru/vacancy/139861323"
     },
     {
       "s": "hh.ru",
@@ -1066,32 +1105,6 @@
       "role": "product",
       "sal": "от 200 000 ₽",
       "url": "https://hh.ru/vacancy/139546097"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140163857,
-      "date": "2026-12-07",
-      "time": "17:33",
-      "t": "Менеджер по рекламе",
-      "c": "«Spar», Офис",
-      "lvl": "unknown",
-      "fmt": "office",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140163857"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140233863,
-      "date": "2026-12-07",
-      "time": "17:27",
-      "t": "Продуктовый дизайнер в команду «Под ключ»",
-      "c": "Профи.ру",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "product",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140233863"
     },
     {
       "s": "hh.ru",
