@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-10",
   "jobs": [
     {
       "s": "uxwork",
@@ -1017,6 +1017,45 @@
     },
     {
       "s": "hh.ru",
+      "pid": 138314274,
+      "date": "2026-12-10",
+      "time": "06:56",
+      "t": "Дизайнер",
+      "c": "Завод Промышленной Электроники и Спецтехники Ангстрем",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/138314274"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140326707,
+      "date": "2026-12-10",
+      "time": "03:02",
+      "t": "Продуктовый дизайнер (маркетплейсы)",
+      "c": "Цыганов Григорий Михайлович",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "product",
+      "sal": "от 150 000 ₽",
+      "url": "https://hh.ru/vacancy/140326707"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139447195,
+      "date": "2026-12-10",
+      "time": "02:09",
+      "t": "Ведущий дизайнер e-commerce / арт-директор (баннеры и карточки маркетплейсов)",
+      "c": "Инфинити",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139447195"
+    },
+    {
+      "s": "hh.ru",
       "pid": 140322342,
       "date": "2026-12-09",
       "time": "22:34",
@@ -1173,16 +1212,16 @@
     },
     {
       "s": "hh.ru",
-      "pid": 139805503,
-      "date": "2026-12-09",
-      "time": "17:11",
-      "t": "Продакт-менеджер",
-      "c": "Фитокосметик",
+      "pid": 140098489,
+      "date": "2026-12-10",
+      "time": "05:45",
+      "t": "UX/UI-дизайнер (корпоративная HR-платформа)",
+      "c": "Компания Апогей",
       "lvl": "unknown",
       "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139805503"
+      "role": "ux",
+      "sal": "от 80 000 до 120 000 ₽",
+      "url": "https://hh.ru/vacancy/140098489"
     },
     {
       "s": "hh.ru",
@@ -1300,19 +1339,6 @@
       "role": "product",
       "sal": null,
       "url": "https://hh.ru/vacancy/139731026"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140244681,
-      "date": "2026-12-08",
-      "time": "09:05",
-      "t": "UX/UI-дизайнер",
-      "c": "Р-Софт",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140244681"
     }
   ]
 }
