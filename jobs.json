@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "jobs": [
     {
       "s": "uxwork",
@@ -939,29 +939,42 @@
     },
     {
       "s": "hh.ru",
-      "pid": 140336166,
-      "date": "2026-12-10",
-      "time": "09:36",
-      "t": "Веб-дизайнер (на проект)",
-      "c": "ERGONOVA",
+      "pid": 140284320,
+      "date": "2026-12-12",
+      "time": "08:51",
+      "t": "Руководитель отдела маркетинга",
+      "c": "Лаборатория косметики Аркадия",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 200 000 до 250 000 ₽",
+      "url": "https://hh.ru/vacancy/140284320"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139900674,
+      "date": "2026-12-12",
+      "time": "07:55",
+      "t": "Коммуникационный дизайнер креативный дизайнер",
+      "c": "КОФЕФЕСТ",
       "lvl": "unknown",
       "fmt": "unknown",
       "role": "other",
       "sal": null,
-      "url": "https://hh.ru/vacancy/140336166"
+      "url": "https://hh.ru/vacancy/139900674"
     },
     {
       "s": "hh.ru",
-      "pid": 140321404,
-      "date": "2026-12-09",
-      "time": "20:18",
-      "t": "AI Product Designer (UI/UX) / AI UI/UX дизайнер",
-      "c": "NewGenApps",
+      "pid": 139187481,
+      "date": "2026-12-12",
+      "time": "07:47",
+      "t": "Руководитель направления продуктового дизайна",
+      "c": "Домклик",
       "lvl": "unknown",
       "fmt": "unknown",
       "role": "product",
       "sal": null,
-      "url": "https://hh.ru/vacancy/140321404"
+      "url": "https://hh.ru/vacancy/139187481"
     },
     {
       "s": "hh.ru",
@@ -1027,32 +1040,6 @@
       "role": "other",
       "sal": null,
       "url": "https://hh.ru/vacancy/138981329"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139893535,
-      "date": "2026-12-11",
-      "time": "17:42",
-      "t": "Директор по продукту (Fashion)",
-      "c": "Козлов Павел Валерьевич",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139893535"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140408952,
-      "date": "2026-12-11",
-      "time": "17:28",
-      "t": "Менеджер по маркетингу/Бренд-менеджер (full-time, офис)",
-      "c": "ANCOR",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140408952"
     },
     {
       "s": "hh.ru",
@@ -1196,19 +1183,6 @@
       "role": "other",
       "sal": null,
       "url": "https://hh.ru/vacancy/140056890"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139861323,
-      "date": "2026-12-10",
-      "time": "20:46",
-      "t": "UX/UI-дизайнер",
-      "c": "ROSSKO",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": "от 180 000 ₽",
-      "url": "https://hh.ru/vacancy/139861323"
     }
   ]
 }
