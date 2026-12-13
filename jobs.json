@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-12",
+  "snapshot_date": "2026-12-13",
   "jobs": [
     {
       "s": "uxwork",
@@ -402,7 +402,7 @@
       "fmt": "unknown",
       "role": "other",
       "sal": "Задачи: — сделать визитку.",
-      "url": "https://t.me/lichinsyan"
+      "url": "https://t.me/dsgn_vacancies/6498"
     },
     {
       "s": "dsgn_vacancies",
@@ -796,6 +796,19 @@
     },
     {
       "s": "hh.ru",
+      "pid": 140421304,
+      "date": "2026-12-13",
+      "time": "07:24",
+      "t": "Продуктовый дизайнер / UX/UI-дизайнер",
+      "c": "Петров Игорь Кириллович",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "product",
+      "sal": "до 80 000 ₽",
+      "url": "https://hh.ru/vacancy/140421304"
+    },
+    {
+      "s": "hh.ru",
       "pid": 139939421,
       "date": "2026-12-12",
       "time": "17:47",
@@ -952,16 +965,16 @@
     },
     {
       "s": "hh.ru",
-      "pid": 140199970,
-      "date": "2026-12-10",
-      "time": "10:17",
-      "t": "Специалист по маркетингу",
-      "c": "Бовиль",
+      "pid": 140326707,
+      "date": "2026-12-13",
+      "time": "03:02",
+      "t": "Продуктовый дизайнер (маркетплейсы)",
+      "c": "Цыганов Григорий Михайлович",
       "lvl": "unknown",
       "fmt": "unknown",
-      "role": "other",
-      "sal": "от 100 000 до 140 000 ₽",
-      "url": "https://hh.ru/vacancy/140199970"
+      "role": "product",
+      "sal": "от 150 000 ₽",
+      "url": "https://hh.ru/vacancy/140326707"
     },
     {
       "s": "hh.ru",
@@ -1121,32 +1134,6 @@
     },
     {
       "s": "hh.ru",
-      "pid": 139799852,
-      "date": "2026-12-12",
-      "time": "15:32",
-      "t": "CPO (Chief Product Officer) / Директор по продукту и цифровой трансформации",
-      "c": "Safia кондитерский дом. Фабрика",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139799852"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139662012,
-      "date": "2026-12-12",
-      "time": "14:47",
-      "t": "Продакт-менеджер",
-      "c": "Издательство МАНН, ИВАНОВ и ФЕРБЕР",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139662012"
-    },
-    {
-      "s": "hh.ru",
       "pid": 140305778,
       "date": "2026-12-12",
       "time": "14:18",
@@ -1248,19 +1235,6 @@
       "role": "other",
       "sal": null,
       "url": "https://hh.ru/vacancy/140118656"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140389173,
-      "date": "2026-12-11",
-      "time": "14:02",
-      "t": "Senior UX/UI-дизайнер",
-      "c": "HighBase",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140389173"
     }
   ]
 }
