@@ -353,6 +353,19 @@
       "url": "https://t.me/elena_gasak"
     },
     {
+      "s": "dsgn_vacancies",
+      "pid": 6517,
+      "date": "2026-12-16",
+      "time": "19:19",
+      "t": "В команду требуется дизайнер",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "Требования : Мы создаем индивидуальные сказки для детей. У нас уже есть готовые сюжеты(где нужна замена лица/имени в сюжете), также важно разрабатывать иллюстрации для новых индивидуальных сюжетов с нуля",
+      "url": "https://t.me/dariashhhv"
+    },
+    {
       "s": "sparklesjobs",
       "pid": 1165,
       "date": "2026-11-24",
@@ -913,6 +926,71 @@
     },
     {
       "s": "hh.ru",
+      "pid": 140426208,
+      "date": "2026-12-16",
+      "time": "23:28",
+      "t": "Веб-дизайнер. Продуктовый дизайнер",
+      "c": "ИГРО",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 130 000 до 170 000 ₽",
+      "url": "https://hh.ru/vacancy/140426208"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139861555,
+      "date": "2026-12-16",
+      "time": "21:31",
+      "t": "Менеджер департамента складных и фиксированных ножей",
+      "c": "Котлер",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/139861555"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140574335,
+      "date": "2026-12-16",
+      "time": "20:37",
+      "t": "Менеджер по работе с партнерами/менеджер по продажам",
+      "c": "Право.ru",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 150 000 ₽",
+      "url": "https://hh.ru/vacancy/140574335"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 134930966,
+      "date": "2026-12-16",
+      "time": "20:18",
+      "t": "Креативный дизайнер (Дизайн-студия по каталогу)",
+      "c": "Faberlic",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/134930966"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140168892,
+      "date": "2026-12-16",
+      "time": "19:59",
+      "t": "AI Product Specialist (Business Analysis & Vibe Coding)",
+      "c": "Rocket Science",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 200 000 ₽",
+      "url": "https://hh.ru/vacancy/140168892"
+    },
+    {
+      "s": "hh.ru",
       "pid": 140572691,
       "date": "2026-12-16",
       "time": "19:23",
@@ -1056,55 +1134,16 @@
     },
     {
       "s": "hh.ru",
-      "pid": 140567497,
+      "pid": 139861323,
       "date": "2026-12-16",
-      "time": "17:38",
-      "t": "Lead UI/UX дизайнер (911)",
-      "c": "Сбер. IT",
-      "lvl": "lead",
+      "time": "20:46",
+      "t": "UX/UI-дизайнер",
+      "c": "ROSSKO",
+      "lvl": "unknown",
       "fmt": "unknown",
       "role": "ux",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140567497"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140163857,
-      "date": "2026-12-16",
-      "time": "17:33",
-      "t": "Менеджер по рекламе",
-      "c": "«Spar», Офис",
-      "lvl": "unknown",
-      "fmt": "office",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140163857"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140565308,
-      "date": "2026-12-16",
-      "time": "17:19",
-      "t": "AI-дизайнер карточек товаров (Ozon / WB) — развитие направления инфографики",
-      "c": "Клиника на Цветном",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 70 000 до 110 000 ₽",
-      "url": "https://hh.ru/vacancy/140565308"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139671138,
-      "date": "2026-12-16",
-      "time": "17:13",
-      "t": "Руководитель отдела продукта в онлайн-школу дизайна интерьера",
-      "c": "Школа дизайна Маши Черной",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 120 000 до 180 000 ₽",
-      "url": "https://hh.ru/vacancy/139671138"
+      "sal": "от 180 000 ₽",
+      "url": "https://hh.ru/vacancy/139861323"
     },
     {
       "s": "hh.ru",
@@ -1196,19 +1235,6 @@
       "role": "ux",
       "sal": null,
       "url": "https://hh.ru/vacancy/139641897"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139713521,
-      "date": "2026-12-15",
-      "time": "20:30",
-      "t": "UX/UI-дизайнер (проектировщик интерфейсов)",
-      "c": "СИНЕРГИЯ",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": "до 200 000 ₽",
-      "url": "https://hh.ru/vacancy/139713521"
     }
   ]
 }
