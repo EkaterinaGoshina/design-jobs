@@ -198,19 +198,6 @@
     },
     {
       "s": "dsgn_vacancies",
-      "pid": 6541,
-      "date": "2026-12-24",
-      "time": "08:11",
-      "t": "Нужен дизайнер",
-      "c": "—",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "Задачи :",
-      "url": "https://t.me/qr_code_studio"
-    },
-    {
-      "s": "dsgn_vacancies",
       "pid": 6545,
       "date": "2026-12-24",
       "time": "16:05",
@@ -390,6 +377,32 @@
       "role": "other",
       "sal": "Нужен дизайнер для баннеров.  Нужно 4–6 баннеров для сайта и Telegram в тёмно-синей/электрик-синей стилистике с серебристыми 3D-элементами. Размеры: 1440×500, 1080×1080, 1080×1350, 1080×1920. Тексты и CTA дадим. Подробнее в лс. Контакт",
       "url": "http://t.me/cuesoul"
+    },
+    {
+      "s": "dsgn_vacancies",
+      "pid": 6564,
+      "date": "2026-12-29",
+      "time": "18:46",
+      "t": "Дизайнер обложек для D&D-шоу на YouTube",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "В команду D&D-шоу ищут дизайнера, который хорошо разбирается в создании обложек для выпусков на YouTube. Контакт",
+      "url": "https://t.me/PatrickOMurry"
+    },
+    {
+      "s": "dsgn_vacancies",
+      "pid": 6565,
+      "date": "2026-12-29",
+      "time": "20:31",
+      "t": "Дизайнер в автошколу",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "Ищу дизайнера для проекта. Нужна разработка логотипа. Ниша: автошкола. Контакт",
+      "url": "https://t.me/kpstalk"
     },
     {
       "s": "sparklesjobs",
@@ -705,19 +718,6 @@
     },
     {
       "s": "huggabletalents",
-      "pid": 3313,
-      "date": "2026-12-22",
-      "time": "07:02",
-      "t": "Бренд-менеджер в ИНВИТРО",
-      "c": "ИНВИТРО",
-      "lvl": "unknown",
-      "fmt": "hybrid",
-      "role": "other",
-      "sal": "Гибрид, офис в Москве, З/П обсуждается индивидуально ИНВИТРО",
-      "url": "https://hh.ru/vacancy/140595862?hhtmFromLabel=employer_vacancy_tab&amp;hhtmFrom=employer"
-    },
-    {
-      "s": "huggabletalents",
       "pid": 3318,
       "date": "2026-12-24",
       "time": "07:01",
@@ -821,6 +821,19 @@
       "url": "https://t.me/huggabletalents/3333"
     },
     {
+      "s": "huggabletalents",
+      "pid": 3335,
+      "date": "2026-12-29",
+      "time": "18:45",
+      "t": "Сколько карьерных нравоучений вы успели выслушать за этот год от знакомых и блогеров? В следующем карьерном итоге разбираемся: что точно пер",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "⏪ ⏩",
+      "url": "https://t.me/huggabletalents/3335"
+    },
+    {
       "s": "careerspace",
       "pid": 15870,
       "date": "2026-12-25",
@@ -858,6 +871,32 @@
       "role": "other",
       "sal": "Как отдохнуть в новогодние каникулы, если страшно пропустить хорошую вакансию? Подготовили для вас небольшой план, который поможет не выпасть из потока, но при этом и не загрузит вас неприятной работой. напишите нам",
       "url": "https://t.me/nastya_careerspace_bot?start=telegram-careerspace-case-281226_3"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141151025,
+      "date": "2026-12-29",
+      "time": "18:10",
+      "t": "UX/UI-дизайнер (Junior+/Middle)",
+      "c": "Evercode Lab",
+      "lvl": "middle",
+      "fmt": "unknown",
+      "role": "ux",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/141151025"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 134807413,
+      "date": "2026-12-29",
+      "time": "17:40",
+      "t": "Senior UI/UX дизайнер",
+      "c": "ИдаПроджект",
+      "lvl": "senior",
+      "fmt": "unknown",
+      "role": "ux",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/134807413"
     },
     {
       "s": "hh.ru",
@@ -1017,29 +1056,81 @@
     },
     {
       "s": "hh.ru",
-      "pid": 134807413,
+      "pid": 140410985,
       "date": "2026-12-29",
-      "time": "17:40",
-      "t": "Senior UI/UX дизайнер",
-      "c": "ИдаПроджект",
-      "lvl": "senior",
+      "time": "18:49",
+      "t": "Веб-дизайнер",
+      "c": "585, Холдинг",
+      "lvl": "unknown",
       "fmt": "unknown",
-      "role": "ux",
+      "role": "other",
       "sal": null,
-      "url": "https://hh.ru/vacancy/134807413"
+      "url": "https://hh.ru/vacancy/140410985"
     },
     {
       "s": "hh.ru",
-      "pid": 141105701,
-      "date": "2026-12-25",
-      "time": "18:07",
-      "t": "UX/UI дизайнер",
-      "c": "ДИРЕКТ ТЕХ",
+      "pid": 139485215,
+      "date": "2026-12-29",
+      "time": "18:49",
+      "t": "Ведущий продакт-менеджер (игрушки)",
+      "c": "СИМБАТ",
       "lvl": "unknown",
       "fmt": "unknown",
-      "role": "ux",
+      "role": "other",
+      "sal": "от 250 000 ₽",
+      "url": "https://hh.ru/vacancy/139485215"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141151325,
+      "date": "2026-12-29",
+      "time": "18:46",
+      "t": "Менеджер продукта водоочистное оборудование",
+      "c": "Гейзер, группа компаний",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
       "sal": null,
-      "url": "https://hh.ru/vacancy/141105701"
+      "url": "https://hh.ru/vacancy/141151325"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141151324,
+      "date": "2026-12-29",
+      "time": "18:46",
+      "t": "UI/UX-дизайнер / Product Designer — AI-хакатон RW+",
+      "c": "Realweb",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "product",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/141151324"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 138765030,
+      "date": "2026-12-29",
+      "time": "17:11",
+      "t": "Старший дизайнер продукта",
+      "c": "Компания «СПОРТМАСТЕР», Офис",
+      "lvl": "senior",
+      "fmt": "office",
+      "role": "product",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/138765030"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140553977,
+      "date": "2026-12-29",
+      "time": "17:11",
+      "t": "Старший Бренд менеджер (одежда для спорта и плавания)",
+      "c": "Компания «СПОРТМАСТЕР», Офис",
+      "lvl": "senior",
+      "fmt": "office",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140553977"
     },
     {
       "s": "hh.ru",
@@ -1121,68 +1212,16 @@
     },
     {
       "s": "hh.ru",
-      "pid": 140619745,
+      "pid": 140270374,
       "date": "2026-12-29",
-      "time": "15:10",
-      "t": "Менеджер по работе с клиентами",
-      "c": "Овен",
+      "time": "17:34",
+      "t": "Ведущий UX/UI-дизайнер",
+      "c": "NAUKA",
       "lvl": "unknown",
       "fmt": "unknown",
-      "role": "other",
+      "role": "ux",
       "sal": null,
-      "url": "https://hh.ru/vacancy/140619745"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139367490,
-      "date": "2026-12-29",
-      "time": "13:59",
-      "t": "Front-End Lead (игровая платформа)",
-      "c": "GG Orbit",
-      "lvl": "lead",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139367490"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139008395,
-      "date": "2026-12-29",
-      "time": "13:50",
-      "t": "Старший UX-редактор",
-      "c": "S7 Group",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139008395"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 141145756,
-      "date": "2026-12-29",
-      "time": "13:37",
-      "t": "Менеджер продукта (логистика)",
-      "c": "Ozon Офис и Коммерция",
-      "lvl": "unknown",
-      "fmt": "office",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/141145756"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140377414,
-      "date": "2026-12-29",
-      "time": "12:27",
-      "t": "Руководитель отдела продаж на маркетплейсах",
-      "c": "Петхичев Ахмедхан Аркадьевич",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 200 000 ₽",
-      "url": "https://hh.ru/vacancy/140377414"
+      "url": "https://hh.ru/vacancy/140270374"
     },
     {
       "s": "hh.ru",
@@ -1289,32 +1328,6 @@
       "url": "https://hh.ru/vacancy/141120585"
     },
     {
-      "s": "hh.ru",
-      "pid": 141114310,
-      "date": "2026-12-27",
-      "time": "23:41",
-      "t": "Графический и веб-дизайнер (Middle+)",
-      "c": "OnBali",
-      "lvl": "middle",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/141114310"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140305778,
-      "date": "2026-12-27",
-      "time": "14:18",
-      "t": "Senior UX/UI дизайнер (Web)",
-      "c": "Bono Digital x Creative",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/140305778"
-    },
-    {
       "s": "zarubezhom_jobs",
       "pid": 4528,
       "date": "2026-12-24",
@@ -1326,6 +1339,19 @@
       "role": "other",
       "sal": "📍 Remote с доступом в офисы в Дубае, Лондоне, Ереване, Белграде",
       "url": "https://top.co/careers/11225"
+    },
+    {
+      "s": "zarubezhom_jobs",
+      "pid": 4546,
+      "date": "2026-12-29",
+      "time": "15:03",
+      "t": "Доступны направления…",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "🎄 Подарок, который приближает к офферу  Знаете того, кто сейчас в поиске работы? Подарите ему подписку на профильные направления Connectable Jobs:  в одном месте собраны вакансии в 450+ компаниях, где работают русскоговорящие команды",
+      "url": "https://t.me/zarubezhom_jobs/4546"
     }
   ]
 }
