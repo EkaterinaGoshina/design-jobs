@@ -198,19 +198,6 @@
     },
     {
       "s": "dsgn_vacancies",
-      "pid": 6549,
-      "date": "2026-12-25",
-      "time": "15:07",
-      "t": "Требуется дизайнер",
-      "c": "—",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "Задачи :",
-      "url": "https://t.me/galya_dani"
-    },
-    {
-      "s": "dsgn_vacancies",
       "pid": 6550,
       "date": "2026-12-25",
       "time": "17:05",
@@ -403,6 +390,19 @@
       "role": "other",
       "sal": "Нужно 4–6 баннеров для сайта и Telegram в тёмно-синей/электрик-синей стилистике с серебристыми 3D-элементами. Размеры: 1440×500, 1080×1080, 1080×1350, 1080×1920. Тексты и CTA дадим. Контакт",
       "url": "https://t.me/Cuesoul"
+    },
+    {
+      "s": "dsgn_vacancies",
+      "pid": 6569,
+      "date": "2026-12-30",
+      "time": "19:07",
+      "t": "Ищу дизайнера для Instagram (постоянно, удалённо).",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "remote",
+      "role": "other",
+      "sal": "Задачи: — 2 карусели в неделю.",
+      "url": "https://t.me/AnastasyaV06"
     },
     {
       "s": "sparklesjobs",
@@ -601,19 +601,6 @@
     },
     {
       "s": "young_relocate",
-      "pid": 2294,
-      "date": "2026-12-18",
-      "time": "08:04",
-      "t": "#дайджест",
-      "c": "—",
-      "lvl": "unknown",
-      "fmt": "remote",
-      "role": "product",
-      "sal": "Дайджест вакансий от зарубежных компаний на удаленку или релокацию ⚡️",
-      "url": "https://t.me/young_relocate/2294"
-    },
-    {
-      "s": "young_relocate",
       "pid": 2298,
       "date": "2026-12-21",
       "time": "08:02",
@@ -717,17 +704,17 @@
       "url": "https://wantapply.com/operations-manager-ai-bots-at-tribute?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=organic_posts"
     },
     {
-      "s": "huggabletalents",
-      "pid": 3318,
-      "date": "2026-12-24",
-      "time": "07:01",
-      "t": "Менеджер категории / Category Manager в Reckitt",
-      "c": "Reckitt",
+      "s": "young_relocate",
+      "pid": 2316,
+      "date": "2026-12-30",
+      "time": "16:09",
+      "t": "Одна грамматическая форма может обесценить ваш опыт на собеседовании",
+      "c": "—",
       "lvl": "unknown",
-      "fmt": "hybrid",
+      "fmt": "unknown",
       "role": "other",
-      "sal": "Гибрид, офис в Москве, З/П обсуждается индивидуально Reckitt",
-      "url": "https://hh.ru/vacancy/139706771?hhtmFromLabel=employer_vacancy_tab&amp;hhtmFrom=employer"
+      "sal": "Представьте: вас спрашивают о проекте, над которым вы работали. Вы хотите сказать: «Я разработал платёжный сервис».",
+      "url": "https://t.me/young_relocate/2316"
     },
     {
       "s": "huggabletalents",
@@ -858,6 +845,32 @@
       "role": "other",
       "sal": "К вечному вопросу «Почему мне не отвечают на отклики?»",
       "url": "http://hh.ru/"
+    },
+    {
+      "s": "huggabletalents",
+      "pid": 3339,
+      "date": "2026-12-30",
+      "time": "14:01",
+      "t": "Специалист по медиапланированию в Бруснику",
+      "c": "Бруснику",
+      "lvl": "unknown",
+      "fmt": "hybrid",
+      "role": "other",
+      "sal": "Гибрид, офис в Москве, З/П обсуждается индивидуально Брусника",
+      "url": "https://hh.ru/vacancy/137869286?hhtmFromLabel=employer_vacancy_tab&amp;hhtmFrom=employer"
+    },
+    {
+      "s": "huggabletalents",
+      "pid": 3340,
+      "date": "2026-12-30",
+      "time": "17:01",
+      "t": "Самый сомнительный тренд — открытые разборки сотрудников и работодателей в соцсетях",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "⏪ Кажется, в этом году мы с вами прочитали гораздо больше чужих рабочих переписок, чем планировали",
+      "url": "https://t.me/huggabletalents/3340"
     },
     {
       "s": "careerspace",
@@ -1082,6 +1095,97 @@
     },
     {
       "s": "hh.ru",
+      "pid": 140199970,
+      "date": "2026-12-28",
+      "time": "10:17",
+      "t": "Специалист по маркетингу",
+      "c": "Бовиль",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 100 000 до 140 000 ₽",
+      "url": "https://hh.ru/vacancy/140199970"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140321666,
+      "date": "2026-12-30",
+      "time": "21:05",
+      "t": "Спикер-эксперт по дизайну интерьеров (запись и разработка курсов)/Менеджер образовательных продуктов",
+      "c": "ГЕОМЕТРИУМ школа Дизайна Интерьера",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "product",
+      "sal": "от 60 000 до 80 000 ₽",
+      "url": "https://hh.ru/vacancy/140321666"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141006063,
+      "date": "2026-12-30",
+      "time": "18:38",
+      "t": "Руководитель отдела маркетинга",
+      "c": "СТЕНДМЕБЕЛЬ",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/141006063"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 139994059,
+      "date": "2026-12-30",
+      "time": "18:17",
+      "t": "Категорийный менеджер/Менеджер продукта/Менеджер товарного направления/(запуск новых товаров)",
+      "c": "УДАЧА",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 150 000 ₽",
+      "url": "https://hh.ru/vacancy/139994059"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140129941,
+      "date": "2026-12-30",
+      "time": "18:13",
+      "t": "Продуктолог / Менеджер по продукту / Продакт-менеджер (ниша бытовой техники и электроники)",
+      "c": "rodinka.recruitment (ИП Звездин Егор Романович)",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 150 000 до 200 000 ₽",
+      "url": "https://hh.ru/vacancy/140129941"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141167060,
+      "date": "2026-12-30",
+      "time": "17:29",
+      "t": "Контент-продюсер",
+      "c": "Körting",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "от 110 000 до 160 000 ₽",
+      "url": "https://hh.ru/vacancy/141167060"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 141083391,
+      "date": "2026-12-30",
+      "time": "17:17",
+      "t": "Продакт-менеджер",
+      "c": "Фитокосметик",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/141083391"
+    },
+    {
+      "s": "hh.ru",
       "pid": 140127176,
       "date": "2026-12-30",
       "time": "16:45",
@@ -1092,6 +1196,19 @@
       "role": "other",
       "sal": null,
       "url": "https://hh.ru/vacancy/140127176"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140711963,
+      "date": "2026-12-30",
+      "time": "16:44",
+      "t": "Ведущий Бренд-менеджер",
+      "c": "KOVER.RU",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140711963"
     },
     {
       "s": "hh.ru",
@@ -1147,58 +1264,6 @@
     },
     {
       "s": "hh.ru",
-      "pid": 140706397,
-      "date": "2026-12-30",
-      "time": "15:03",
-      "t": "Специалист по маркетингу B2B",
-      "c": "SafeTech (СэйфТек)",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "до 130 000 ₽",
-      "url": "https://hh.ru/vacancy/140706397"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139485215,
-      "date": "2026-12-30",
-      "time": "14:58",
-      "t": "Ведущий продакт-менеджер (игрушки)",
-      "c": "СИМБАТ",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 250 000 ₽",
-      "url": "https://hh.ru/vacancy/139485215"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139983913,
-      "date": "2026-12-30",
-      "time": "14:40",
-      "t": "Ведущий продуктовый дизайнер",
-      "c": "Фалькон Тех",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "product",
-      "sal": "до 250 000 ₽",
-      "url": "https://hh.ru/vacancy/139983913"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140893085,
-      "date": "2026-12-30",
-      "time": "14:37",
-      "t": "Менеджер по маркетплейсам [WILDBERIIES]",
-      "c": "Дружинин Василий Григорьевич",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 150 000 до 200 000 ₽",
-      "url": "https://hh.ru/vacancy/140893085"
-    },
-    {
-      "s": "hh.ru",
       "pid": 140305778,
       "date": "2026-12-30",
       "time": "14:18",
@@ -1209,58 +1274,6 @@
       "role": "ux",
       "sal": null,
       "url": "https://hh.ru/vacancy/140305778"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139980754,
-      "date": "2026-12-30",
-      "time": "13:42",
-      "t": "Senior ASO Specialist",
-      "c": "Brilic Media",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139980754"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 140888290,
-      "date": "2026-12-30",
-      "time": "13:27",
-      "t": "PR-менеджер / менеджер по коммуникациям бренда BOTAVIKOS",
-      "c": "Botavikos",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "до 150 000 ₽",
-      "url": "https://hh.ru/vacancy/140888290"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 141162316,
-      "date": "2026-12-30",
-      "time": "13:05",
-      "t": "Дизайнер-конструктор",
-      "c": "ПТП ЗАРЯД",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/141162316"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 139978791,
-      "date": "2026-12-30",
-      "time": "13:02",
-      "t": "Head of VIP / Руководитель VIP-направления (iGaming)",
-      "c": "KOLDEXI LTD",
-      "lvl": "lead",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 150 000 до 400 000 ₽",
-      "url": "https://hh.ru/vacancy/139978791"
     },
     {
       "s": "hh.ru",
@@ -1367,32 +1380,6 @@
       "url": "https://hh.ru/vacancy/140056890"
     },
     {
-      "s": "hh.ru",
-      "pid": 139531709,
-      "date": "2026-12-28",
-      "time": "13:38",
-      "t": "Product Designer (Senior)",
-      "c": "Winline. IT & TECH",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "product",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/139531709"
-    },
-    {
-      "s": "zarubezhom_jobs",
-      "pid": 4528,
-      "date": "2026-12-24",
-      "time": "15:01",
-      "t": "Customer Support Specialist в The Open Platform",
-      "c": "The Open Platform",
-      "lvl": "unknown",
-      "fmt": "remote",
-      "role": "other",
-      "sal": "📍 Remote с доступом в офисы в Дубае, Лондоне, Ереване, Белграде",
-      "url": "https://top.co/careers/11225"
-    },
-    {
       "s": "zarubezhom_jobs",
       "pid": 4546,
       "date": "2026-12-29",
@@ -1417,6 +1404,19 @@
       "role": "other",
       "sal": "💙 Уже несколько наших читателей получили оффер в эту компанию",
       "url": "https://job-boards.greenhouse.io/finom/jobs/5088711101"
+    },
+    {
+      "s": "zarubezhom_jobs",
+      "pid": 4549,
+      "date": "2026-12-30",
+      "time": "15:04",
+      "t": "Ура! 2026 год почти закончился, самое время подвести итоги",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "🎄 Мы пересмотрели всё, о чём рассказывали в канале за последние 12 месяцев, и выбрали компании года в десяти категориях: от самых громких раундов и экзитов до стартапов, которые стали вышими любимчиками.",
+      "url": "https://t.me/zarubezhom_jobs/4549"
     }
   ]
 }
