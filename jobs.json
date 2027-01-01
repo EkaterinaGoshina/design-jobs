@@ -198,19 +198,6 @@
     },
     {
       "s": "dsgn_vacancies",
-      "pid": 6554,
-      "date": "2026-12-26",
-      "time": "15:51",
-      "t": "Дизайнер обложек для YouTube",
-      "c": "—",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "Задачи: Нужно создавать обложки по примерам заказчика. Важно чувствовать стилистику, работать по ТЗ и уметь дорабатывать изображения вручную. Одной генерации в ИИ недостаточно.",
-      "url": "https://t.me/nikkireew"
-    },
-    {
-      "s": "dsgn_vacancies",
       "pid": 6555,
       "date": "2026-12-26",
       "time": "19:03",
@@ -416,6 +403,19 @@
       "role": "other",
       "sal": "Задачи: Создать коммерческую презентацию для корпоративного направления хоккейного проекта",
       "url": "https://t.me/mister_makaroshki"
+    },
+    {
+      "s": "dsgn_vacancies",
+      "pid": 6574,
+      "date": "2027-01-01",
+      "time": "18:00",
+      "t": "Нужен дизайнер для карточек вайлдебрис",
+      "c": "—",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": "ниша - электроника. 2 артикула по 8-9 слайдов. без портфолио не обращаться Контакт",
+      "url": "https://t.me/dsgn_vacancies/6574"
     },
     {
       "s": "sparklesjobs",
@@ -939,6 +939,19 @@
     },
     {
       "s": "hh.ru",
+      "pid": 134807413,
+      "date": "2027-01-01",
+      "time": "17:40",
+      "t": "Senior UI/UX дизайнер",
+      "c": "ИдаПроджект",
+      "lvl": "senior",
+      "fmt": "unknown",
+      "role": "ux",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/134807413"
+    },
+    {
+      "s": "hh.ru",
       "pid": 140265664,
       "date": "2027-01-01",
       "time": "16:07",
@@ -1095,19 +1108,6 @@
     },
     {
       "s": "hh.ru",
-      "pid": 134807413,
-      "date": "2026-12-29",
-      "time": "17:40",
-      "t": "Senior UI/UX дизайнер",
-      "c": "ИдаПроджект",
-      "lvl": "senior",
-      "fmt": "unknown",
-      "role": "ux",
-      "sal": null,
-      "url": "https://hh.ru/vacancy/134807413"
-    },
-    {
-      "s": "hh.ru",
       "pid": 140678449,
       "date": "2026-12-29",
       "time": "11:39",
@@ -1144,6 +1144,45 @@
       "role": "product",
       "sal": "от 80 000 ₽",
       "url": "https://hh.ru/vacancy/141124548"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140410985,
+      "date": "2027-01-01",
+      "time": "18:49",
+      "t": "Веб-дизайнер",
+      "c": "585, Холдинг",
+      "lvl": "unknown",
+      "fmt": "unknown",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140410985"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 138765030,
+      "date": "2027-01-01",
+      "time": "17:11",
+      "t": "Старший дизайнер продукта",
+      "c": "Компания «СПОРТМАСТЕР», Офис",
+      "lvl": "senior",
+      "fmt": "office",
+      "role": "product",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/138765030"
+    },
+    {
+      "s": "hh.ru",
+      "pid": 140553977,
+      "date": "2027-01-01",
+      "time": "17:11",
+      "t": "Старший Бренд менеджер (одежда для спорта и плавания)",
+      "c": "Компания «СПОРТМАСТЕР», Офис",
+      "lvl": "senior",
+      "fmt": "office",
+      "role": "other",
+      "sal": null,
+      "url": "https://hh.ru/vacancy/140553977"
     },
     {
       "s": "hh.ru",
@@ -1251,29 +1290,16 @@
     },
     {
       "s": "hh.ru",
-      "pid": 139656782,
+      "pid": 140270374,
       "date": "2027-01-01",
-      "time": "11:31",
-      "t": "Growth продакт-менеджер",
-      "c": "«Азбука вкуса». Digital&e-com",
+      "time": "17:34",
+      "t": "Ведущий UX/UI-дизайнер",
+      "c": "NAUKA",
       "lvl": "unknown",
       "fmt": "unknown",
-      "role": "other",
+      "role": "ux",
       "sal": null,
-      "url": "https://hh.ru/vacancy/139656782"
-    },
-    {
-      "s": "hh.ru",
-      "pid": 141043461,
-      "date": "2027-01-01",
-      "time": "11:24",
-      "t": "Менеджер маркетплейса OZON",
-      "c": "Алгоритмы одежды",
-      "lvl": "unknown",
-      "fmt": "unknown",
-      "role": "other",
-      "sal": "от 110 000 до 260 000 ₽",
-      "url": "https://hh.ru/vacancy/141043461"
+      "url": "https://hh.ru/vacancy/140270374"
     },
     {
       "s": "hh.ru",
